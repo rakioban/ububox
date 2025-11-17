@@ -1,0 +1,19 @@
+All resulting files should be checked in at github under https://github.com/rakioban/ububox/code
+
+create a file vm.config and a file vm.bat
+
+vm.config contains config values like 
+* memory
+* initial disk size
+* ubuntu version
+* admin user name
+* admin user password
+* vbox-name
+vm.bat is a windows script and should create an ubuntu virtaulbox-vm, based on vm.config
+* install ubuntu
+* install guest additions
+* create admin user
+* install git
+* update system
+* clone  https://github.com/rakioban/ububox/
+
